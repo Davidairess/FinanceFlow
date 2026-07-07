@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinanceFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>💰 FinanceFlow</h1>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Saldo</h3>
+        <span id="saldo">R$ 0,00</span>
+      </div>
+
+      <div class="card">
+        <h3>Receitas</h3>
+        <span id="receitas">R$ 0,00</span>
+      </div>
+
+      <div class="card">
+        <h3>Despesas</h3>
+        <span id="despesas">R$ 0,00</span>
+      </div>
+      <div class="card">
+  <h3>Qtd. Receitas</h3>
+  <span id="qtdReceitas">0</span>
+</div>
+
+<div class="card">
+  <h3>Qtd. Despesas</h3>
+  <span id="qtdDespesas">0</span>
+</div>
+
+    </div>
+    <div class="grafico">
+  <h2>Resumo visual</h2>
+
+  <div class="barra-box">
+    <div class="barra-info">
+      <span>Receitas</span>
+      <span id="percentualReceitas">0%</span>
+    </div>
+    <div class="barra-bg">
+      <div class="barra receitas-barra" id="barraReceitas"></div>
+    </div>
+  </div>
+
+  <div class="barra-box">
+    <div class="barra-info">
+      <span>Despesas</span>
+      <span id="percentualDespesas">0%</span>
+    </div>
+    <div class="barra-bg">
+      <div class="barra despesas-barra" id="barraDespesas"></div>
+    </div>
+  </div>
+</div>
+
+    <div class="formulario">
+
+      <input
+        type="text"
+        id="descricao"
+        placeholder="Descrição"
+      >
+
+      <input
+        type="number"
+        id="valor"
+        placeholder="Valor"
+      >
+
+      <select id="tipo">
+        <option value="receita">Receita</option>
+        <option value="despesa">Despesa</option>
+      </select>
+
+      <button onclick="adicionarMovimentacao()">
+        Adicionar
+      </button>
+
+    </div>
+
+    <div class="historico">
+
+      <h2>Histórico</h2>
+      <input
+  type="text"
+  id="pesquisa"
+  placeholder="Pesquisar movimentação..."
+  oninput="atualizarTela()"
+  class="pesquisa"
+/>
+<select id="filtro" onchange="atualizarTela()">
+  <option value="todos">Todos</option>
+  <option value="receita">Receitas</option>
+  <option value="despesa">Despesas</option>
+</select>
+<button onclick="exportarCSV()" class="export-btn">
+  📥 Exportar Relatório
+</button>
+
+      <ul id="listaMovimentacoes"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 36px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.card h3 {
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.card span {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.formulario {
+  background: #1e293b;
+  padding: 24px;
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+input,
+select,
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+input,
+select {
+  background: #f8fafc;
+}
+
+button {
+  background: #22c55e;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+.historico {
+  background: #1e293b;
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.historico h2 {
+  margin-bottom: 18px;
+}
+
+ul {
+  list-style: none;
+}
+
+.item {
+  background: #0f172a;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.receita {
+  border-left: 5px solid #22c55e;
+}
+
+.despesa {
+  border-left: 5px solid #ef4444;
+}
+
+.delete {
+  background: #ef4444;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.delete:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+}
+.item div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.item small {
+  color: #94a3b8;
+  font-size: 12px;
+}
+.pesquisa {
+  width: 100%;
+  margin-bottom: 18px;
+}
+#filtro {
+  width: 100%;
+  margin-bottom: 18px;
+}
+.grafico {
+  background: #1e293b;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+.grafico h2 {
+  margin-bottom: 20px;
+}
+
+.barra-box {
+  margin-bottom: 18px;
+}
+
+.barra-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #cbd5e1;
+}
+
+.barra-bg {
+  width: 100%;
+  height: 16px;
+  background: #0f172a;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.barra {
+  height: 100%;
+  width: 0%;
+  transition: 0.3s;
+}
+
+.receitas-barra {
+  background: #22c55e;
+}
+
+.despesas-barra {
+  background: #ef4444;
+}
+.export-btn {
+  width: 100%;
+  margin-bottom: 18px;
+  background: #38bdf8;
+}
+
+.export-btn:hover {
+  background: #0284c7;
+}
